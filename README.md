@@ -3,7 +3,6 @@
 ### 1) UI Framework
 *   **Start from:** `UIService`.
 *   **Logic:** Asynchronous UI management using specialized controllers. Strict separation between different kinds of elements.
-*   **Tech stack:** `UniTask`, `VContainer`.
 
 ### 2) Distributed State & Network Architecture (WIP)
 *   **Start from:** `UserContext`.
